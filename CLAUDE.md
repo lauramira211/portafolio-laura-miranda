@@ -4,7 +4,7 @@ Idioma de trabajo: **español**.
 
 ## Qué es
 Portafolio personal de una sola página de **Laura Miranda** (Bogotá, Colombia): estudiante de desarrollo de
-software, +1 año con automatizaciones de IA, fundadora de **Somosscarlett** y creadora de **Scarlett** (CRM omnicanal).
+software, +1 año con automatizaciones de IA, fundadora de **Somosscarlett** y creadora de **Scarlett** (framework local para construir software sobre CLIs de IA).
 
 - Archivo único: `index.html` (HTML + CSS + JS en el mismo archivo, sin frameworks ni build).
 - Ubicación fija de clones: `C:\Users\Usuario\Documents\pagina web\Link pagina web\portafolio-forja\`.
@@ -15,8 +15,8 @@ software, +1 año con automatizaciones de IA, fundadora de **Somosscarlett** y c
 1. Menú fijo: logo "✦ Laura **Miranda**", Portafolio, Recurso gratis, botón "Hablemos".
 2. Portada (`#top`): "El código improvisado falla en silencio; el código **seguro escala**." + brasas animadas.
 3. Sobre mí (`#sobre-mi`): foto con insignia "L", dos párrafos, ubicación, 2 botones.
-4. Portafolio (`#portafolio`): 01 Somosscarlett (framework, somosscarlett.com), 02 Scarlett CRM
-   (somossscarlett.com, con tres "s"), 03 "Próximo proyecto" (en construcción).
+4. Portafolio (`#portafolio`): 01 Somosscarlett (framework, somosscarlett.com), 02 "Próximo proyecto" (en construcción).
+   La tarjeta de Scarlett CRM se quitó a pedido.
 5. Cómo trabajo (`#proceso`): Diagnóstico, Blueprint, Construcción.
 6. Recurso gratis (`#guia`): "Mira cómo opera Scarlett por dentro" (formulario de **demo**, no envía nada).
 7. Pie de página: © 2026 Laura Miranda, TikTok y LinkedIn.
@@ -43,6 +43,6 @@ Secciones **eliminadas a pedido**: Servicios, Contacto (y el título "Lo que he 
 - [ ] WhatsApp o enlace de agenda para "Hablemos" y "Escríbeme por WhatsApp" (hoy apuntan a `#contacto`, que ya no existe).
 - [ ] Enlaces reales de TikTok y LinkedIn (hoy `href="#"`).
 - [ ] Guía del recurso gratuito: archivo/enlace y dónde recibir los correos; el formulario hoy es solo de muestra.
-- [ ] Capturas de los proyectos 01 y 02 (opcional) y nombre/detalle del proyecto 03.
+- [ ] Capturas de los proyecto 01 (opcional) y nombre/detalle del proyecto 02.
 - [ ] Descripción para buscadores (`<meta name="description">` sigue con placeholder).
 - [ ] Publicar (por ejemplo en Vercel) cuando todo lo anterior esté listo.
