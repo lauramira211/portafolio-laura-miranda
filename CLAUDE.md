@@ -18,10 +18,13 @@ emprendedora, +1 año con automatizaciones de IA, fundadora de **Somosscarlett**
 4. Portafolio (`#portafolio`): solo Somosscarlett (framework, somosscarlett.com); el otro proyecto está en proceso y no se muestra (pedido de Laura).
    La tarjeta de Scarlett CRM se quitó a pedido.
 5. Cómo trabajo (`#proceso`): Diagnóstico, Blueprint, Construcción.
-6. Recurso gratis (`#guia`): "Mira cómo opera Scarlett por dentro" (formulario de **demo**, no envía nada).
+6. Llamado a la acción (`#guia`): botón a somosscarlett.com (reemplazó el recurso gratis con formulario, a pedido).
 7. Pie de página: © 2026 Laura Miranda, TikTok y LinkedIn.
 
 Secciones **eliminadas a pedido**: Servicios, Contacto (y el título "Lo que he forjado" del portafolio).
+
+## Idiomas
+- Español e inglés (botón EN/ES del menú; por defecto según el navegador; `?lang=en` fuerza inglés). Las traducciones están en el objeto `EN` del script: todo texto nuevo o cambiado necesita la suya.
 
 ## Diseño
 - Paleta **morada** tomada de sus sitios: `#a78bfa` (acento), `#c4b5fd` (claro), `#7c3aed` (final de degradado),
@@ -42,7 +45,7 @@ Secciones **eliminadas a pedido**: Servicios, Contacto (y el título "Lo que he 
 - [ ] Foto de Laura (sección Sobre mí; hay un `<img>` comentado listo en `assets/laura.jpg`).
 - [ ] WhatsApp o enlace de agenda para "Hablemos" y "Escríbeme por WhatsApp" (hoy apuntan a `#contacto`, que ya no existe).
 - [ ] Enlaces reales de TikTok y LinkedIn (hoy `href="#"`).
-- [ ] Guía del recurso gratuito: archivo/enlace y dónde recibir los correos; el formulario hoy es solo de muestra.
 - [ ] Capturas de los proyecto 01 (opcional) y nombre/detalle del proyecto 02.
 - [ ] Descripción para buscadores (`<meta name="description">` sigue con placeholder).
-- [ ] Publicar (por ejemplo en Vercel) cuando todo lo anterior esté listo.
+- [x] Publicado en https://portafolio-laura-miranda.vercel.app (2026-12-22, `vercel deploy --prod` subiendo solo `index.html`; faltan foto y correo).
+- Visitas: Umami (https://stats.somosscarlett.com), sitio «Portafolio Laura»; la línea de `script.js` va antes de `</head>`. El clic en «Ir a somosscarlett.com» se cuenta como evento `clic-ir-a-web`.

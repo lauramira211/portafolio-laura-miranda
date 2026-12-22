@@ -36,6 +36,8 @@ nav{display:flex;align-items:center;justify-content:space-between;height:84px}
 .btn-ghost{border:1px solid var(--line);background:#ffffff08}
 .btn-ghost:hover{border-color:#52525b}
 .btn-sm{padding:10px 22px}
+.lang{background:none;border:1px solid var(--line);border-radius:999px;color:#d4d4d8;font:inherit;font-size:.8rem;padding:7px 14px;cursor:pointer}
+.lang:hover{color:#fff;border-color:#a78bfa66}
 
 /* hero */
 .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:140px 0 80px;overflow:hidden;
@@ -135,13 +137,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
   .about,.guide{grid-template-columns:1fr}.g3{grid-template-columns:1fr}.guide{padding:32px}
 }
 </style>
+<script defer src="https://stats.somosscarlett.com/script.js" data-website-id="582f24c4-88b2-42b7-abf3-401dff1a2661" data-domains="portafolio-laura-miranda.vercel.app"></script>
 </head>
 <body>
 
 <header><div class="wrap"><nav>
   <a href="#top" class="logo"><span style="color:var(--orange)">✦</span> <i>Laura</i> <b>Miranda</b></a>
   <div class="links">
-    <a href="#portafolio">Portafolio</a><a href="#guia">Recurso gratis</a>
+    <a href="#portafolio">Portafolio</a><a href="#guia">Somosscarlett</a>
+    <button type="button" class="lang" id="lang" aria-label="Read in English">EN</button>
     <a href="#contacto" class="btn btn-primary btn-sm">Hablemos →</a>
   </div>
 </nav></div></header>
@@ -206,10 +210,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 </div></section>
 
 <section id="guia"><div class="wrap"><div class="guide rv">
-  <div><div class="eyebrow">Recurso gratis</div><h2 style="font-size:2.4rem">Mira cómo opera <span class="grad">Somosscarlett</span> por dentro.</h2><p class="sub">Déjame tu correo y te lo envío.</p></div>
-  <form class="form" onsubmit="event.preventDefault();this.querySelector('button').textContent='¡Listo! (demo)'">
-    <input type="email" placeholder="tu@correo.com" required><button class="btn btn-primary">Quiero verlo →</button>
-  </form>
+  <div><div class="eyebrow">Somosscarlett</div><h2 style="font-size:2.4rem">Mira cómo opera <span class="grad">Somosscarlett</span> por dentro.</h2><p class="sub">Entra a mi web y conoce el framework.</p></div>
+  <a href="https://somosscarlett.com/" target="_blank" rel="noopener" class="btn btn-primary" onclick="window.umami&&umami.track('clic-ir-a-web')">Ir a somosscarlett.com →</a>
 </div></div></section>
 
 </main>
@@ -226,6 +228,40 @@ for(let i=0;i<28;i++){const s=document.createElement('span');
 // aparecer al hacer scroll
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// idioma ES / EN (al agregar o cambiar un texto en español, agregar aquí su traducción)
+const EN={
+'Portafolio':'Portfolio','Hablemos →':"Let's talk →",
+'El código improvisado falla en silencio;':'Improvised code fails silently;','el código':'secure code','seguro escala.':'scales.',
+'Agentes, automatizaciones y soluciones de IA':'AI agents, automations and solutions','construidas con fundamentos.':'built on solid foundations.',
+'Ver cómo trabajo →':'See how I work →','[Tu foto aquí]':'[Your photo here]','Sobre mí':'About me','Hola, soy Laura.':"Hi, I'm Laura.",
+'🤖 Automatizo negocios con IA':'🤖 I automate businesses with AI','🚀 Emprendedora':'🚀 Entrepreneur',
+'Llevo más de un año trabajando con automatizaciones de IA. Me gusta convertir procesos manuales y repetitivos en sistemas que funcionan solos.':"I've been working with AI automations for over a year. I like turning manual, repetitive processes into systems that run on their own.",
+'Soy fundadora de':"I'm the founder of",
+', un framework local para construir software sobre CLIs de IA, con la arquitectura antes que el código. Todo lo que ofrezco lo construyo y lo uso yo primero.':', a local framework for building software on top of AI CLIs, with architecture before code. Everything I offer, I build and use myself first.',
+'Escríbeme por WhatsApp →':'Message me on WhatsApp →','Ver proyectos':'View projects',
+'Framework local para construir software sobre CLIs de IA. Arquitectura antes que código, 44 comandos especializados y agentes virtuales para evitar el vibe coding.':'A local framework for building software on top of AI CLIs. Architecture before code, 44 specialized commands and virtual agents to avoid vibe coding.',
+'Framework local':'Local framework','CLIs de IA':'AI CLIs','44 comandos':'44 commands','Agentes virtuales':'Virtual agents',
+'Creadora · Fundadora':'Creator · Founder','Conocer Somosscarlett':'Discover Somosscarlett',
+'Cómo trabajo':'How I work','Tres pasos.':'Three steps.','Cero improvisación.':'Zero improvisation.','Primero el plan, después el código.':'Plan first, code second.',
+'Diagnóstico':'Diagnosis','Me aseguro de entender el problema.':'I make sure I understand the problem.',
+'Plan de fases, arquitectura y límites.':'Phases, architecture and limits.',
+'Defino el mapa técnico antes de tocar producción: flujos, entradas y salidas, seguridad, integraciones y alcance por etapas.':'I map out the technical side before touching production: flows, inputs and outputs, security, integrations and scope by stage.',
+'Construcción':'Build','Implementación en VS Code y Claude Code.':'Implementation in VS Code and Claude Code.',
+'Mira cómo opera':'See how','por dentro.':'works under the hood.','Entra a mi web y conoce el framework.':'Visit my website and get to know the framework.',
+'Ir a somosscarlett.com →':'Go to somosscarlett.com →','© 2026 Laura Miranda. Todos los derechos reservados.':'© 2026 Laura Miranda. All rights reserved.'
+};
+const textos=[],tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(tw.nextNode()){const n=tw.currentNode,k=n.data.trim();if(Object.hasOwn(EN,k))textos.push([n,n.data,n.data.replace(k,()=>EN[k])])}
+const boton=document.getElementById('lang'),titulo=document.title;let idioma;
+function ponerIdioma(l){idioma=l;const en=l==='en';
+  textos.forEach(([n,es,tr])=>n.data=en?tr:es);
+  document.documentElement.lang=l;
+  document.title=en?'Laura Miranda · AI Automation and Somosscarlett':titulo;
+  boton.textContent=en?'ES':'EN';boton.setAttribute('aria-label',en?'Leer en español':'Read in English')}
+let guardado;try{guardado=localStorage.getItem('idioma')}catch(x){}
+const pedido=new URLSearchParams(location.search).get('lang');
+ponerIdioma(['es','en'].includes(pedido)?pedido:guardado||((navigator.language||'es').startsWith('es')?'es':'en'));
+boton.onclick=()=>{ponerIdioma(idioma==='en'?'es':'en');try{localStorage.setItem('idioma',idioma)}catch(x){}};
 </script>
 </body>
 </html>
