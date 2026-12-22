@@ -3,8 +3,8 @@
 Idioma de trabajo: **español**.
 
 ## Qué es
-Portafolio personal de una sola página de **Laura Miranda** (Bogotá, Colombia): estudiante de desarrollo de
-software, +1 año con automatizaciones de IA, fundadora de **Somosscarlett** y creadora de **Scarlett** (framework local para construir software sobre CLIs de IA).
+Portafolio personal de una sola página de **Laura Miranda** (Bogotá, Colombia): automatiza negocios con IA,
+emprendedora, +1 año con automatizaciones de IA, fundadora de **Somosscarlett** (framework local para construir software sobre CLIs de IA).
 
 - Archivo único: `index.html` (HTML + CSS + JS en el mismo archivo, sin frameworks ni build).
 - Ubicación fija de clones: `C:\Users\Usuario\Documents\pagina web\Link pagina web\portafolio-forja\`.
@@ -15,7 +15,7 @@ software, +1 año con automatizaciones de IA, fundadora de **Somosscarlett** y c
 1. Menú fijo: logo "✦ Laura **Miranda**", Portafolio, Recurso gratis, botón "Hablemos".
 2. Portada (`#top`): "El código improvisado falla en silencio; el código **seguro escala**." + brasas animadas.
 3. Sobre mí (`#sobre-mi`): foto con insignia "L", dos párrafos, ubicación, 2 botones.
-4. Portafolio (`#portafolio`): 01 Somosscarlett (framework, somosscarlett.com), 02 "Próximo proyecto" (en construcción).
+4. Portafolio (`#portafolio`): solo Somosscarlett (framework, somosscarlett.com); el otro proyecto está en proceso y no se muestra (pedido de Laura).
    La tarjeta de Scarlett CRM se quitó a pedido.
 5. Cómo trabajo (`#proceso`): Diagnóstico, Blueprint, Construcción.
 6. Recurso gratis (`#guia`): "Mira cómo opera Scarlett por dentro" (formulario de **demo**, no envía nada).
